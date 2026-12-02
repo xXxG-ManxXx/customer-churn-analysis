@@ -1,3 +1,5 @@
+# Data files: too big for GitHub, and anyone can download them from the source
+data/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

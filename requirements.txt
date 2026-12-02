@@ -1,0 +1,8 @@
+pandas
+openpyxl
+pyarrow
+duckdb
+matplotlib
+seaborn
+scikit-learn
+ipykernel
