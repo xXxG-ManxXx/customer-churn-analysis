@@ -1,0 +1,7 @@
+step,rows_remaining,rows_removed,pct_of_raw_rows_remaining,reason
+Raw data,1067371,,100.0,Original Data: All transactions Dec 2009 - Dec 2011
+1. Remove exact duplicates,1033036,34335.0,96.8,"The rows identical in every column are most likely logged twice, keeping them would increase purchase counts and inflate spending"
+2. Remove missing Customer ID,797885,235151.0,74.8,"Removed missing customer IDs as a row without a customer ID can't be linked to any customer, thus cant be used for churn or customer segmentation"
+3. Move cancellations to return table,779495,18390.0,73.0,Cancellations are not purchases and are moved to a separate returns table to use later as a churn feature
+4. Remove non-product stock codes,776637,2858.0,72.8,"Stock codes starting with a digit are fees and admin entries (e.g. POST, BANK CHARGES), not a product a customer chooses"
+5. Remove zero/negative quantity or price,776577,60.0,72.8,Zero or Negative quantities/prices are not real sales (e.g. free items or adjustments)
